@@ -25,7 +25,5 @@ Recordings/
 Thumbs.db
 
 # Build output
-*.apk
-*.aab
 *.exe
 *.app
